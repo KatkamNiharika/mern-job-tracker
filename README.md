@@ -84,18 +84,23 @@ MERN-Job-Tracker/
 ## Screenshots
 
 ### Login Page
+
 ![Login Page](screenshots/login.png)
 
 ### Dashboard
+
 ![Dashboard](screenshots/dashboard.png)
 
 ### Dashboard Statistics
+
 ![Dashboard Statistics](screenshots/dashboard-stats.png)
 
 ### Add Job Application
+
 ![Add Application](screenshots/add%20application.png)
 
 ### Edit Job Application
+
 ![Edit Application](screenshots/edit%20application.png)
 
 ## Installation and Setup
@@ -109,8 +114,8 @@ MERN-Job-Tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
-cd MERN-Job-Tracker
+git clone https://github.com/KatkamNiharika/mern-job-tracker.git
+cd mern-job-tracker
 ```
 
 ### 2. Install dependencies
@@ -192,46 +197,44 @@ The tests cover:
 
 ## AI Development Experience — Code0
 
-I used the Code0 VS Code extension during development to assist with understanding the project architecture and improving my development workflow.
+I used the Code0 VS Code extension during development to understand the project architecture, review backend security, analyze authorization testing, and evaluate frontend-backend integration.
 
 ### Activities
 
 **1. Repository Analysis**
 
-- Task: Asked Code0 to analyse the project workspace.
+- Task: Asked Code0 to analyse the existing project workspace without modifying files.
 - How it helped: Helped identify the project structure, technologies, and possible improvements.
-- What I verified: [Add how you checked the findings.]
-- Outcome: [Describe the actual result.]
+- What I verified: Compared its findings with the actual project folders and files.
+- Outcome: Improved my understanding of the existing project organization and development requirements.
 
 **2. Backend Architecture Review**
 
 - Task: Asked Code0 to explain the responsibilities of config, controllers, middleware, models, and routes.
-- How it helped: Improved my understanding of backend architecture and request flow.
-- What I verified: [Describe what you checked in your project.]
-- Outcome: [Describe what you learned or changed.]
+- How it helped: Explained backend architecture and how requests and JWT authentication flow through the application.
+- What I verified: Checked the project folders and compared the explanation with the backend structure.
+- Outcome: Improved my understanding of backend separation of responsibilities and request handling.
 
-**3. [Actual Code0 Activity]**
+**3. Backend Security Review**
 
-- Task: [Describe the task.]
-- How it helped: [Describe the assistance.]
-- What I verified: [Describe your verification.]
-- Outcome: [Describe the result.]
+- Task: Used the Code0 Security Reviewer agent to perform a read-only security review of the complete backend.
+- How it helped: Identified potential security improvements related to JWT storage, brute-force protection, password length validation, and authorization.
+- What I verified: Reviewed authentication middleware, job controllers, password hashing, validation middleware, and existing smoke tests.
+- Outcome: Found no confirmed cross-user job access vulnerability. Identified additional security improvements and authorization tests. No files were modified.
 
-**4. [Actual Code0 Activity]**
+**4. Authorization Test Analysis**
 
-- Task: [Describe the task.]
-- How it helped: [Describe the assistance.]
-- What I verified: [Describe your verification.]
-- Outcome: [Describe the result.]
+- Task: Asked Code0 to analyze the existing backend smoke-test script and identify missing authorization test cases.
+- How it helped: Identified missing tests for cross-user job access, job updates, job deletion, and invalid or expired JWT tokens.
+- What I verified: Reviewed the smoke-test script, authentication middleware, job routes, and job controllers.
+- Outcome: Identified additional test scenarios and their expected HTTP status codes. Code0 performed read-only analysis without modifying files.
 
-**5. [Actual Code0 Activity]**
+**5. Frontend and Backend Integration Review**
 
-- Task: [Describe the task.]
-- How it helped: [Describe the assistance.]
-- What I verified: [Describe your verification.]
-- Outcome: [Describe the result.]
-
-*Note: The activities above should reflect actual work performed using Code0. Replace all placeholders before submission.*
+- Task: Used Code0 to review the integration between the React frontend and Express backend.
+- How it helped: Analyzed Axios communication, JWT token handling, protected routes, form validation, API error handling, and deployment configuration.
+- What I verified: Reviewed the Axios API service, token storage utility, route guards, React forms, backend routes, and validation middleware.
+- Outcome: Confirmed that the main frontend-backend integration paths were consistent. Identified improvement opportunities involving token security, session validation, form constraints, error messages, and deployment configuration. No files were modified.
 
 ## Future Improvements
 
@@ -244,3 +247,5 @@ I used the Code0 VS Code extension during development to assist with understandi
 ## Author
 
 Developed as part of a Software Developer Internship Practical Assessment.
+
+GitHub Repository: https://github.com/KatkamNiharika/mern-job-tracker

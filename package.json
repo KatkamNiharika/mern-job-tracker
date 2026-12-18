@@ -1,0 +1,13 @@
+{
+  "name": "mern-job-tracker",
+  "version": "1.0.0",
+  "description": "Job application tracker built with MongoDB, Express, React and Node.js",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "test:smoke": "npm --prefix server run test:smoke"
+  },
+  "license": "ISC"
+}
